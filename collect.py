@@ -45,6 +45,7 @@ KEYWORDS = [
     "ガンダム", "ガンプラ", "GUNDAM", "ザク", "シャア", "ジオン",
     "METAL BUILD", "ROBOT魂", "MOBILE SUIT",
     "鋼彈", "鋼普拉", "高達", "薩克", "吉翁", "夏亞",
+    "ハロプラ", "HAROPLA", "哈囉",
 ]
 # 型號縮寫要「完整單字」才算（避免 jpg 被當成 PG）
 GRADE_PATTERN = r"(?<![A-Za-z])(HG|HGUC|RG|MG|MGEX|MGSD|PG|EG)(?![A-Za-z])"
@@ -57,7 +58,7 @@ EXCLUDE = ["在庫あり", "グミ", "ガンダムデカール", "アッセン�
 URGENT_RULES = [
     {"label": "新套件",
      # 「商品系列」和「新品字眼」兩組都要命中
-     "all": [r"(?<![A-Za-z])(HG|HGUC|HGCE|HGAW|RG|MG|MGEX|MGSD|PG|EG|SD|RE/100|FM)(?![A-Za-z])|ROBOT魂|METAL BUILD|METAL ROBOT魂|超合金|GUNDAM ASSEMBLE|オプションパーツセット|ガンプラ",
+     "all": [r"(?<![A-Za-z])(HG|HGUC|HGCE|HGAW|RG|MG|MGEX|MGSD|PG|EG|SD|RE/100|FM)(?![A-Za-z])|ROBOT魂|METAL BUILD|METAL ROBOT魂|超合金|GUNDAM ASSEMBLE|オプションパーツセット|ガンプラ|ハロプラ|HAROPLA",
              r"新商品|新作|発売決定|商品化|受注開始|予約開始|予約受付開始|初公開|発表|発売予定|登場"],
      "none": ["再販", "在庫", "デカール", "入荷", "販売中", "抽選", "2次", "二次", "２次", "3次", "３次", "紹介", "COLLECTION",
               "レビュー", "組み立て", "素組", "ソフビ", "魂ストア", "[閒聊]", "[開箱]", "[心得]",
